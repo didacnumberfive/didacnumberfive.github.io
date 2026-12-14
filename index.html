@@ -5,8 +5,8 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <meta content="#0d1019" name="theme-color"/>
-<meta content="Juegos independientes para Android de Mr Grasalba: Sudoku Zen, Quizora, DeepMine, Treasure Grid y Last Tower." name="description"/>
-<title>Mr Grasalba · Indie Games</title>
+<meta content="Juegos y aplicaciones Android de Mr Grasalba: Sudoku Zen, Quizora, DeepMine, Treasure Grid, Last Tower y Leonida Atlas." name="description"/>
+<title>Mr Grasalba · Juegos y aplicaciones</title>
 <style>
     :root { color-scheme:dark; --bg:#0d1019; --panel:#171c2a; --panel2:#1c2333; --ink:#f3f2ed; --muted:#a7adbb; --gold:#e8c47b; --stroke:#303747; }
     * { box-sizing:border-box; }
@@ -45,6 +45,10 @@
     .quizora { background:radial-gradient(circle at center,#6351a6,#292548 70%); }
     .treasure { background:radial-gradient(circle at center,#376f69,#193736 70%); }
     .lasttower { background:radial-gradient(circle at center,#4d83a5,#182e4b 70%); }
+
+    .leonida { background:radial-gradient(circle at center,#5c355d,#21152f 72%); }
+    .leonida-icon { width:114px; height:114px; position:relative; z-index:1; border-radius:26px; box-shadow:0 20px 60px #0007; }
+    .availability { display:block; margin-top:12px; color:var(--muted); font-size:13px; }
     .lasttower .symbol { color:#ffe1a6; }
     .treasure .symbol { color:#ffe7a6; }
     .game { position:relative; }
@@ -81,32 +85,125 @@
 </head>
 <body>
 <header><div class="wrap nav">
-<a aria-label="Inicio" class="brand" href="#top"><span class="brand-mark">✦</span><span>Mr Grasalba <span style="color:var(--gold)">/ Games</span></span></a>
-<nav aria-label="Principal" class="nav-right"><a data-i18n="navGames" href="#games">Juegos</a><a data-i18n="navAbout" href="#about">Sobre mí</a><div aria-label="Idioma" class="switch"><button aria-pressed="true" id="es" type="button">ES</button><button aria-pressed="false" id="en" type="button">EN</button></div></nav>
+<a aria-label="Inicio" class="brand" href="#top"><span class="brand-mark">✦</span><span>Mr Grasalba <span data-i18n="brandCategory" style="color:var(--gold)">/ Juegos y apps</span></span></a>
+<nav aria-label="Principal" class="nav-right"><a data-i18n="navGames" href="#games">Proyectos</a><a data-i18n="navAbout" href="#about">Sobre mí</a><div aria-label="Idioma" class="switch"><button aria-pressed="true" id="es" type="button">ES</button><button aria-pressed="false" id="en" type="button">EN</button></div></nav>
 </div></header>
 <main id="top">
-<section class="hero wrap"><span class="eyebrow" data-i18n="eyebrow">DESARROLLO INDEPENDIENTE · ANDROID</span><h1 data-i18n-html="heroTitle">Juegos sencillos.<br/><span class="accent">Buenas partidas.</span></h1><p data-i18n="heroDesc">Diseño y desarrollo juegos para disfrutar a tu ritmo: lógica, conocimiento y pequeños desafíos para cada día.</p><a class="btn" data-i18n="explore" href="#games">Descubrir los juegos ↓</a></section>
-<section aria-labelledby="games-title" class="games wrap" id="games"><div class="section-top"><div><span class="eyebrow" data-i18n="collection">MI COLECCIÓN</span><h2 data-i18n="gamesTitle" id="games-title">Juegos y proyectos</h2></div><span class="section-note" data-i18n="gamesHint">Una colección en crecimiento.</span></div>
+<section class="hero wrap"><span class="eyebrow" data-i18n="eyebrow">DESARROLLO INDEPENDIENTE · ANDROID</span><h1 data-i18n-html="heroTitle">Juegos para disfrutar.<br><span class="accent">Apps para explorar.</span></h1><p data-i18n="heroDesc">Creo juegos y aplicaciones para Android: lógica, conocimiento, pequeños desafíos y herramientas para explorar a tu ritmo.</p><a class="btn" data-i18n="explore" href="#games">Descubrir los proyectos ↓</a></section>
+<section aria-labelledby="games-title" class="games wrap" id="games"><div class="section-top"><div><span class="eyebrow" data-i18n="collection">MI COLECCIÓN</span><h2 data-i18n="gamesTitle" id="games-title">Juegos y aplicaciones</h2></div><span class="section-note" data-i18n="gamesHint">Seis proyectos, una misma dedicación.</span></div>
 <div class="grid">
 <article class="game"><a aria-label="Google Play: Sudoku Zen" class="card-play" href="https://play.google.com/store/apps/details?id=com.didacnumberfive.sudoku" rel="noopener noreferrer" target="_blank"></a><div class="visual sudoku"><div aria-hidden="true" class="symbol">1 9<br/>4 6</div></div><div class="game-body"><span class="game-tag" data-i18n="logic">LÓGICA Y CONCENTRACIÓN</span><h3>Sudoku Zen</h3><p class="game-desc" data-i18n="sudokuDesc">Sudokus para todos los niveles, retos diarios y partidas para entrenar la mente.</p><div class="game-links"><a data-i18n="playVisit" href="https://play.google.com/store/apps/details?id=com.didacnumberfive.sudoku" rel="noopener noreferrer" target="_blank">Ver en Google Play</a> <a data-i18n="privacy" href="https://didacnumberfive.github.io/sudoku-privacy/" rel="noopener noreferrer" target="_blank">Privacidad</a> <a data-i18n="terms" href="https://didacnumberfive.github.io/sudoku-terms/" rel="noopener noreferrer" target="_blank">Términos</a></div></div></article>
 <article class="game"><a aria-label="Google Play: Quizora" class="card-play" href="https://play.google.com/store/apps/details?id=com.didacnumberfive.quizora" rel="noopener noreferrer" target="_blank"></a><div class="visual quizora"><div aria-hidden="true" class="symbol">?</div></div><div class="game-body"><span class="game-tag" data-i18n="trivia">PREGUNTAS Y CULTURA</span><h3>Quizora</h3><p class="game-desc" data-i18n="quizoraDesc">Pon a prueba tus conocimientos con preguntas de cultura general y distintas dificultades.</p><div class="game-links"><a data-i18n="playVisit" href="https://play.google.com/store/apps/details?id=com.didacnumberfive.quizora" rel="noopener noreferrer" target="_blank">Ver en Google Play</a> <a data-i18n="privacy" href="https://didacnumberfive.github.io/quizora-privacy/" rel="noopener noreferrer" target="_blank">Privacidad</a> <a data-i18n="terms" href="https://didacnumberfive.github.io/quizora-terms/" rel="noopener noreferrer" target="_blank">Términos</a></div></div></article>
 <article class="game"><a aria-label="Google Play: DeepMine" class="card-play" href="https://play.google.com/store/apps/details?id=com.didacnumberfive.buscaminas" rel="noopener noreferrer" target="_blank"></a><div class="visual deepmine"><div aria-hidden="true" class="symbol">⚒</div></div><div class="game-body"><span class="game-tag" data-i18n="puzzle">CLÁSICO DE ESTRATEGIA</span><h3>DeepMine</h3><p class="game-desc" data-i18n="mineDesc">Una reinterpretación del clásico buscaminas: descubre casillas, evita minas y supera desafíos.</p><div class="game-links"><a data-i18n="playVisit" href="https://play.google.com/store/apps/details?id=com.didacnumberfive.buscaminas" rel="noopener noreferrer" target="_blank">Ver en Google Play</a> <a data-i18n="privacy" href="https://didacnumberfive.github.io/buscaminas-privacy/" rel="noopener noreferrer" target="_blank">Privacidad</a> <a data-i18n="terms" href="https://didacnumberfive.github.io/buscaminas-terms/" rel="noopener noreferrer" target="_blank">Términos</a></div></div></article>
 <article class="game"><a aria-label="Google Play: Treasure Grid" class="card-play" href="https://play.google.com/store/apps/details?id=com.didacnumberfive.treasuregrid" rel="noopener noreferrer" target="_blank"></a><div class="visual treasure"><div aria-hidden="true" class="symbol">💎</div></div><div class="game-body"><span class="game-tag" data-i18n="treasureTag">EXPLORACIÓN Y ESTRATEGIA</span><h3>Treasure Grid</h3><p class="game-desc" data-i18n="treasureDesc">Explora casillas, descubre reliquias, mejora tus habilidades y completa desafíos diarios y semanales.</p><div class="game-links"><a data-i18n="playVisit" href="https://play.google.com/store/apps/details?id=com.didacnumberfive.treasuregrid" rel="noopener noreferrer" target="_blank">Ver en Google Play</a> <a data-i18n="privacy" href="https://didacnumberfive.github.io/treasure-grid-privacy/" rel="noopener noreferrer" target="_blank">Privacidad</a> <a data-i18n="terms" href="https://didacnumberfive.github.io/treasure-grid-terms/" rel="noopener noreferrer" target="_blank">Términos</a></div></div></article>
 <article class="game"><div class="visual lasttower"><div aria-hidden="true" class="symbol">♜</div></div><div class="game-body"><span class="game-tag" data-i18n="towerTag">DEFENSA Y PROGRESIÓN</span><h3>Last Tower</h3><p class="game-desc" data-i18n="towerDesc">Defiende tu torre en combates automáticos, mejora tu equipo y prepárate para la siguiente expedición.</p><div class="game-links"><span class="play-note" data-i18n="development">En desarrollo</span> <a data-i18n="privacy" href="https://didacnumberfive.github.io/last-tower-privacy/" rel="noopener noreferrer" target="_blank">Privacidad</a> <a data-i18n="terms" href="https://didacnumberfive.github.io/last-tower-terms/" rel="noopener noreferrer" target="_blank">Términos</a></div></div></article>
+
+<article class="game" id="leonida-atlas">
+  <div class="visual leonida"><img class="leonida-icon" src="assets/leonida-atlas.svg" alt="" width="114" height="114" loading="lazy"/></div>
+  <div class="game-body">
+    <span class="game-tag" data-i18n="atlasTag">GUÍA Y MAPA · GTA VI</span>
+    <h3>Leonida Atlas</h3>
+    <p class="game-desc" data-i18n="atlasDesc">Guía comunitaria no oficial de GTA VI: consulta el mapa y las fichas, organiza tus marcadores y guarda tu progreso en el dispositivo. Sin publicidad.</p>
+    <span class="availability" data-i18n="testing">En pruebas</span>
+    <div class="game-links">
+      <a data-i18n="privacy" href="https://didacnumberfive.github.io/leonidas-atlas-privacy/" rel="noopener noreferrer" target="_blank">Privacidad</a>
+      <a data-i18n="terms" href="https://didacnumberfive.github.io/leonidas-atlas-terms/" rel="noopener noreferrer" target="_blank">Términos</a>
+      <a data-i18n="deleteData" href="https://didacnumberfive.github.io/leonidas-atlas-delete-account/" rel="noopener noreferrer" target="_blank">Eliminar datos</a>
+    </div>
+  </div>
+</article>
 </div>
 </section>
-<section class="about" id="about"><div class="wrap about-inner"><div><span class="eyebrow" data-i18n="who">DETRÁS DE LOS JUEGOS</span><h2 data-i18n="aboutTitle">Un desarrollador.<br/>Muchas ideas.</h2></div><div><p data-i18n="aboutDesc">Soy Didac Villalba, desarrollador independiente. Creo juegos móviles accesibles, con una presentación cuidada y mecánicas fáciles de aprender. Este es el espacio donde reuniré mis proyectos y sus enlaces oficiales.</p><a class="contact" href="mailto:didacnumberfive@gmail.com">didacnumberfive@gmail.com ↗</a></div></div></section>
+<section class="about" id="about"><div class="wrap about-inner"><div><span class="eyebrow" data-i18n="who">DETRÁS DE LOS PROYECTOS</span><h2 data-i18n="aboutTitle">Un desarrollador.<br/>Muchas ideas.</h2></div><div><p data-i18n="aboutDesc">Soy Didac Villalba, desarrollador independiente. Creo juegos y aplicaciones para Android con una presentación cuidada y funciones fáciles de usar. Aquí encontrarás mis proyectos y sus enlaces oficiales.</p><a class="contact" href="mailto:didacnumberfive@gmail.com">didacnumberfive@gmail.com ↗</a></div></div></section>
 </main>
-<footer><div class="wrap footer-inner"><span>© <span id="year"></span> Mr Grasalba · Indie Games</span><span data-i18n="footer">Hecho con dedicación · Web estática sin cookies ni analítica</span></div></footer>
+<footer><div class="wrap footer-inner"><span>© <span id="year"></span> <span data-i18n="footerBrand">Mr Grasalba · Juegos y aplicaciones</span></span><span data-i18n="footer">Hecho con dedicación · Web estática sin cookies ni analítica</span></div></footer>
 <script>
     // Last Tower permanece en desarrollo hasta disponer de su ficha pública de Google Play.
 
     const translations = {
-      es:{navGames:'Juegos',navAbout:'Sobre mí',eyebrow:'DESARROLLO INDEPENDIENTE · ANDROID',heroTitle:'Juegos sencillos.<br><span class="accent">Buenas partidas.</span>',heroDesc:'Diseño y desarrollo juegos para disfrutar a tu ritmo: lógica, conocimiento y pequeños desafíos para cada día.',explore:'Descubrir los juegos ↓',collection:'MI COLECCIÓN',gamesTitle:'Juegos y proyectos',gamesHint:'Una colección en crecimiento.',logic:'LÓGICA Y CONCENTRACIÓN',trivia:'PREGUNTAS Y CULTURA',puzzle:'CLÁSICO DE ESTRATEGIA',sudokuDesc:'Sudokus para todos los niveles, retos diarios y partidas para entrenar la mente.',quizoraDesc:'Pon a prueba tus conocimientos con preguntas de cultura general y distintas dificultades.',mineDesc:'Una reinterpretación del clásico buscaminas: descubre casillas, evita minas y supera desafíos.',treasureTag:'EXPLORACIÓN Y ESTRATEGIA',treasureDesc:'Explora casillas, descubre reliquias, mejora tus habilidades y completa desafíos diarios y semanales.',playSearch:'Ver en Google Play',playVisit:'Ver en Google Play',privacy:'Privacidad',terms:'Términos',development:'En desarrollo',towerTag:'DEFENSA Y PROGRESIÓN',towerDesc:'Defiende tu torre en combates automáticos, mejora tu equipo y prepárate para la siguiente expedición.',coming:'Más información próximamente',who:'DETRÁS DE LOS JUEGOS',aboutTitle:'Un desarrollador. Muchas ideas.',aboutDesc:'Soy Didac Villalba, desarrollador independiente. Creo juegos móviles accesibles, con una presentación cuidada y mecánicas fáciles de aprender. Este es el espacio donde reuniré mis proyectos y sus enlaces oficiales.',footer:'Hecho con dedicación · Web estática sin cookies ni analítica'},
-      en:{navGames:'Games',navAbout:'About',eyebrow:'INDEPENDENT DEVELOPMENT · ANDROID',heroTitle:'Simple games.<br><span class="accent">Great moments.</span>',heroDesc:'I design and develop games to enjoy at your own pace: logic, knowledge and small daily challenges.',explore:'Explore the games ↓',collection:'MY COLLECTION',gamesTitle:'Games and projects',gamesHint:'A growing collection.',logic:'LOGIC & FOCUS',trivia:'TRIVIA & KNOWLEDGE',puzzle:'CLASSIC STRATEGY',sudokuDesc:'Sudoku for every skill level, daily challenges and puzzles to keep your mind sharp.',quizoraDesc:'Test your knowledge with general trivia questions and multiple difficulty levels.',mineDesc:'A fresh take on classic Minesweeper: uncover tiles, avoid mines and beat new challenges.',treasureTag:'EXPLORATION & STRATEGY',treasureDesc:'Explore tiles, discover relics, upgrade abilities and complete daily and weekly challenges.',playSearch:'View on Google Play',playVisit:'View on Google Play',privacy:'Privacy',terms:'Terms',development:'In development',towerTag:'DEFENSE & PROGRESSION',towerDesc:'Defend your tower in automatic battles, upgrade your equipment and prepare for your next expedition.',coming:'More information coming soon',who:'BEHIND THE GAMES',aboutTitle:'One developer. Many ideas.',aboutDesc:'I’m Didac Villalba, an independent developer. I create accessible mobile games with thoughtful design and easy-to-learn mechanics. This is where you’ll find my projects and their official links.',footer:'Made with care · Static website without cookies or analytics'}
-    };
+  "es": {
+    "navGames": "Proyectos",
+    "navAbout": "Sobre mí",
+    "eyebrow": "DESARROLLO INDEPENDIENTE · ANDROID",
+    "heroTitle": "Juegos para disfrutar.<br><span class=\"accent\">Apps para explorar.</span>",
+    "heroDesc": "Creo juegos y aplicaciones para Android: lógica, conocimiento, pequeños desafíos y herramientas para explorar a tu ritmo.",
+    "explore": "Descubrir los proyectos ↓",
+    "collection": "MI COLECCIÓN",
+    "gamesTitle": "Juegos y aplicaciones",
+    "gamesHint": "Seis proyectos, una misma dedicación.",
+    "logic": "LÓGICA Y CONCENTRACIÓN",
+    "trivia": "PREGUNTAS Y CULTURA",
+    "puzzle": "CLÁSICO DE ESTRATEGIA",
+    "sudokuDesc": "Sudokus para todos los niveles, retos diarios y partidas para entrenar la mente.",
+    "quizoraDesc": "Pon a prueba tus conocimientos con preguntas de cultura general y distintas dificultades.",
+    "mineDesc": "Una reinterpretación del clásico buscaminas: descubre casillas, evita minas y supera desafíos.",
+    "treasureTag": "EXPLORACIÓN Y ESTRATEGIA",
+    "treasureDesc": "Explora casillas, descubre reliquias, mejora tus habilidades y completa desafíos diarios y semanales.",
+    "playSearch": "Ver en Google Play",
+    "playVisit": "Ver en Google Play",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "development": "En desarrollo",
+    "towerTag": "DEFENSA Y PROGRESIÓN",
+    "towerDesc": "Defiende tu torre en combates automáticos, mejora tu equipo y prepárate para la siguiente expedición.",
+    "coming": "Más información próximamente",
+    "who": "DETRÁS DE LOS PROYECTOS",
+    "aboutTitle": "Un desarrollador. Muchas ideas.",
+    "aboutDesc": "Soy Didac Villalba, desarrollador independiente. Creo juegos y aplicaciones para Android con una presentación cuidada y funciones fáciles de usar. Aquí encontrarás mis proyectos y sus enlaces oficiales.",
+    "footer": "Hecho con dedicación · Web estática sin cookies ni analítica",
+    "pageTitle": "Mr Grasalba · Juegos y aplicaciones",
+    "pageDescription": "Juegos y aplicaciones Android de Mr Grasalba: Sudoku Zen, Quizora, DeepMine, Treasure Grid, Last Tower y Leonida Atlas.",
+    "brandCategory": "/ Juegos y apps",
+    "atlasTag": "GUÍA Y MAPA · GTA VI",
+    "atlasDesc": "Guía comunitaria no oficial de GTA VI: consulta el mapa y las fichas, organiza tus marcadores y guarda tu progreso en el dispositivo. Sin publicidad.",
+    "testing": "En pruebas",
+    "deleteData": "Eliminar datos",
+    "footerBrand": "Mr Grasalba · Juegos y aplicaciones"
+  },
+  "en": {
+    "navGames": "Projects",
+    "navAbout": "About",
+    "eyebrow": "INDEPENDENT DEVELOPMENT · ANDROID",
+    "heroTitle": "Games to enjoy.<br><span class=\"accent\">Apps to explore.</span>",
+    "heroDesc": "I create Android games and apps: logic, knowledge, small challenges and tools to explore at your own pace.",
+    "explore": "Explore the projects ↓",
+    "collection": "MY COLLECTION",
+    "gamesTitle": "Games and apps",
+    "gamesHint": "Six projects, the same dedication.",
+    "logic": "LOGIC & FOCUS",
+    "trivia": "TRIVIA & KNOWLEDGE",
+    "puzzle": "CLASSIC STRATEGY",
+    "sudokuDesc": "Sudoku for every skill level, daily challenges and puzzles to keep your mind sharp.",
+    "quizoraDesc": "Test your knowledge with general trivia questions and multiple difficulty levels.",
+    "mineDesc": "A fresh take on classic Minesweeper: uncover tiles, avoid mines and beat new challenges.",
+    "treasureTag": "EXPLORATION & STRATEGY",
+    "treasureDesc": "Explore tiles, discover relics, upgrade abilities and complete daily and weekly challenges.",
+    "playSearch": "View on Google Play",
+    "playVisit": "View on Google Play",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "development": "In development",
+    "towerTag": "DEFENSE & PROGRESSION",
+    "towerDesc": "Defend your tower in automatic battles, upgrade your equipment and prepare for your next expedition.",
+    "coming": "More information coming soon",
+    "who": "BEHIND THE PROJECTS",
+    "aboutTitle": "One developer. Many ideas.",
+    "aboutDesc": "I’m Didac Villalba, an independent developer. I create Android games and apps with thoughtful design and easy-to-use features. Here you’ll find my projects and their official links.",
+    "footer": "Made with care · Static website without cookies or analytics",
+    "pageTitle": "Mr Grasalba · Games and apps",
+    "pageDescription": "Android games and apps by Mr Grasalba: Sudoku Zen, Quizora, DeepMine, Treasure Grid, Last Tower and Leonida Atlas.",
+    "brandCategory": "/ Games and apps",
+    "atlasTag": "GTA VI · MAP & GUIDE",
+    "atlasDesc": "An unofficial community GTA VI guide: explore the map and reference entries, organize your markers and save progress on your device. No advertising.",
+    "testing": "In testing",
+    "deleteData": "Delete data",
+    "footerBrand": "Mr Grasalba · Games and apps"
+  }
+};
     function setLanguage(lang) {
       const t=translations[lang]; document.documentElement.lang=lang;
+      document.title=t.pageTitle;
+      document.querySelector('meta[name="description"]').content=t.pageDescription;
       document.querySelectorAll('[data-i18n]').forEach(el=>el.textContent=t[el.dataset.i18n]);
       document.querySelectorAll('[data-i18n-html]').forEach(el=>el.innerHTML=t[el.dataset.i18nHtml]);
       ['es','en'].forEach(l=>document.getElementById(l).setAttribute('aria-pressed',String(l===lang)));
